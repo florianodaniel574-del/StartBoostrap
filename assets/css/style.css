@@ -537,13 +537,28 @@ span{
     background-image: url("../img/map-image.png");
     background-color: #28272B;
     background-size: cover;
-    display: flex;
+    padding: 4rem 3rem;
+ 
+  
+}
+form{
+     display: flex;
     flex-direction: column;
     gap: 3rem;
-    padding: 4rem 3rem;
-    /* justify-content: center; */
-    align-items: center;
+      padding: 2rem 0rem;
+      align-items: center;
 }
+
+.perigo.pronto{
+    background: url("../img/perigo.png") no-repeat right;
+    background-size: 30px;
+    border-color: red;
+    background-color: white;
+ 
+   
+  
+}
+
    .cont-cont{
     text-align: center;
    }
@@ -563,7 +578,7 @@ span{
    .men{
     margin-top: 0.5rem;
     margin-left: 1rem;
-    color: rgb(175, 14, 14);
+    color: rgb(235, 5, 5);
    
    }
    .men1{
@@ -571,18 +586,21 @@ span{
    }
 
    
-   .in .left input{
+   .left input{
     width: 550px;
     height: 70px;
     border-radius: 8px;
     padding-left: 20px;
+    background-color: white;
+  
    }
-   .in .left input:focus, textarea:focus{
+   .left input:focus, textarea:focus{
     outline: none;
     border-color: yellow;
    }
 
-   .in .rigth textarea{
+   .rigth textarea{
+    background-color: white;
     padding-left: 20px;
     padding-top: 10px;
    width: 550px;
@@ -592,6 +610,7 @@ span{
 
    .buu button{
     background-color: #FFC800;
+  
     color: white;
     padding: 1.5rem 3rem;
     border: none;
@@ -673,6 +692,9 @@ footer{
 .open{
     display: block;
 }
+
+
+
 
 /* MEDIA SCREEEN */
 
@@ -863,17 +885,6 @@ header{
     width: 35%;
 }
 
-header{
-      display: flex;
-   justify-content: space-between;
-   align-items: center;
-          top: 0;
-    left: 0;
-      z-index: 10;
-  background-color: #28272B;
-     position: sticky;
-     padding: 1rem 2rem;
-}
 
 
 .img-about{
@@ -918,7 +929,17 @@ header{
 
 }
 
-
+header{
+      display: flex;
+   justify-content: space-between;
+   align-items: center;
+          top: 0;
+    left: 0;
+      z-index: 10;
+  background-color: #28272B;
+     position: sticky;
+     padding: 1rem 2rem;
+}
 
 @media (max-width:1304px) {
     

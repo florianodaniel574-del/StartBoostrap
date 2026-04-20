@@ -134,88 +134,6 @@ var links = document.querySelectorAll(".linke");
       })
    }
 
-
-   // INPUTS
-   var botao = document.getElementById("bt").addEventListener("click", function(){
-    
-    
-      var nome = document.getElementById("nome").value;
-       var email = document.getElementById("email").value;
-        var num = document.getElementById("num").value;
-          var text = document.getElementById("text").value;
-    
-         var m1 = document.getElementById("mensagem1");
-         var m2 = document.getElementById("mensagem2");
-         var m3 = document.getElementById("mensagem3");
-         var m4 = document.getElementById("mensagem4");
-
-
-
-
-         var verdadeiro = true;
-
-          if(nome==="" || nome===null){
-            m1.classList.remove("men1");
-              nome.style.borderColor="red";
-            verdadeiro=false;
-          }else{
-          
-            m1.style.display="none";
-             nome.style.borderColor="";
-           
-          }
-
-
-            if(email===""){
-
-             men.style.display="block";
-            m2.style.color="red";
-           email.style.borderColor="red";
-            verdadeiro=false;
-          }else{
-            m2.style.display="none";
-             email.style.borderColor="";
-          }
-
-
-            if(num===""){
-           m3.style.display="block";
-            m3.style.color="red";
-            num.style.borderColor="red";
-            verdadeiro=false;
-          }else{
-            m3.style.display="none";
-              num.style.borderColor="";
-          
-          }
-
-            if(text===""){
-           m4.style.display="block";
-            m4.style.color="red";
-           text.style.borderColor="red";
-            verdadeiro=false;
-          }else{
-            m4.style.display="none";
-             text.style.borderColor="";
-          }
-
-         //   botao.disabled = !verdadeiro;
-
-          if(verdadeiro===true){
-             var bt = document.getElementById("bt");
-             bt.style.display="none";
-              
-          }else{
-                var botao = document.getElementById("bt");
-           
-          }
-       
-
-
-         
-   });
-   
-
    const header = document.getElementById("header");
    
    window.addEventListener("scroll", function(){
@@ -226,3 +144,96 @@ var links = document.querySelectorAll(".linke");
       }
    })
 
+
+
+     // INPUTS
+   
+  var nome = document.getElementById("nome");
+var email = document.getElementById("email");
+var num = document.getElementById("num");
+var text = document.getElementById("text");
+
+var m1 = document.getElementById("mensagem1");
+var m2 = document.getElementById("mensagem2");
+var m3 = document.getElementById("mensagem3");
+var m4 = document.getElementById("mensagem4");
+
+var bt = document.getElementById("bt");
+
+bt.disabled = true;
+
+/* -------------------- VERIFICAR CAMPOS -------------------- */
+
+function verificarNome() {
+  if (nome.value.trim() === "") {
+    nome.classList.add("pronto");
+    m1.style.display = "block";
+  } else {
+    nome.classList.remove("pronto");
+    m1.style.display = "none";
+  }
+  verificarBotao();
+}
+
+function verificarEmail() {
+  if (email.value.trim() === "") {
+    email.classList.add("pronto");
+    m2.style.display = "block";
+  } else {
+    email.classList.remove("pronto");
+    m2.style.display = "none";
+  }
+  verificarBotao();
+}
+
+function verificarNum() {
+  if (num.value.trim() === "") {
+    num.classList.add("pronto");
+    m3.style.display = "block";
+  } else {
+    num.classList.remove("pronto");
+    m3.style.display = "none";
+  }
+  verificarBotao();
+}
+
+function verificarText() {
+  if (text.value.trim() === "") {
+    text.classList.add("pronto");
+    m4.style.display = "block";
+  } else {
+    text.classList.remove("pronto");
+    m4.style.display = "none";
+  }
+  verificarBotao();
+}
+
+/* -------------------- BOTÃO -------------------- */
+
+function verificarBotao() {
+  if (
+    nome.value.trim() !== "" &&
+    email.value.trim() !== "" &&
+    num.value.trim() !== "" &&
+    text.value.trim() !== ""
+  ) {
+    bt.disabled = false;
+    bt.style.background = "#ffc800";
+  } else {
+    bt.disabled = true;
+    bt.style.background = "#ffc8005d";
+  }
+}
+
+/* -------------------- EVENTOS -------------------- */
+
+nome.addEventListener("blur", verificarNome);
+email.addEventListener("blur", verificarEmail);
+num.addEventListener("blur", verificarNum);
+text.addEventListener("blur", verificarText);
+
+nome.addEventListener("input", verificarBotao);
+email.addEventListener("input", verificarBotao);
+num.addEventListener("input", verificarBotao);
+text.addEventListener("input", verificarBotao);
+   

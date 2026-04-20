@@ -595,33 +595,37 @@
                      <p>Lorem ipsum  sit amet consectetur  ipsam adipisicing   </p>
                 </div>
 
-                   <div class="in">
+                   <form action="" id="form">
 
-                    <div class="left">
-                        <div>
-                            <input type="text" id="nome" required placeholder="Your name*">
-                            <p id="mensagem1" class="men men1" >Preencha o nome</p>
+                       <div class="in">
+                        <div class="left">
+                            <div>
+                                <input type="text" id="nome" class="perigo" required placeholder="Your name*">
+                                <p id="mensagem1" class="men men1" >Preencha o nome</p>
+                            </div>
+                            <div>
+                                <input type="text" id="email"class="perigo" required placeholder="Your email*">
+                                 <p id="mensagem2" class="men men1" >Preencha o email</p>
+                            </div>
+                            <div>
+                                <input type="number" id="num"class="perigo" required placeholder="Your phone*">
+                                 <p id="mensagem3" class="men men1">Preencha o numero</p>
+                            </div>
                         </div>
-                        <div>
-                            <input type="text" id="email" required placeholder="Your email*">
-                             <p id="mensagem2" class="men men1" >Preencha o email</p>
+                        <div class="rigth">
+                            <textarea name="" id="text" class="perigo" placeholder="Your Message" ></textarea>
+                             <p id="mensagem4" class="men men1">preencha o texto</p>
                         </div>
-                        <div>
-                            <input type="number" id="num" required placeholder="Your phone*">
-                             <p id="mensagem3" class="men men1">Preencha o numero</p>
-                        </div>
-                    </div>
+                       </div>
+                     
+                       
+                       <div class="buu" id="bot" >
+                        <button id="bt" >SEND MESSAGE</button>
+                       </div>
 
-                    <div class="rigth">
-                        <textarea name="" id="text" placeholder="Your Message" ></textarea>
-                         <p id="mensagem4" class="men men1">preencha o texto</p>
-                    </div>
+                   </form>
 
-                   </div>
-                   
-                   <div class="buu" id="bot">
-                    <button id="bt" >SEND MESSAGE</button>
-                   </div>
+
                    <p class="desaparece" id="mensagem"></p>
             </section>
         </main>
