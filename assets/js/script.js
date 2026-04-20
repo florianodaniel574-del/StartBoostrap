@@ -163,7 +163,7 @@ var bt = document.getElementById("bt");
 bt.disabled = true;
 
 /* -------------------- VERIFICAR CAMPOS -------------------- */
-
+//ola
 function verificarNome() {
   if (nome.value.trim() === "") {
     nome.classList.add("pronto");
